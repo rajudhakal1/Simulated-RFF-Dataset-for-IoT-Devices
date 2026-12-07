@@ -1,5 +1,5 @@
 # Simulated-RFF-Dataset-for-IoT-Devices
-# Simulated Radio Frequency Fingerprinting Dataset for IoT Devices
+
 
 This dataset consists of In-phase (I) and Quadrature (Q) samples collected from 25 simulated Internet of Things (IoT) devices using MATLAB. The simulation involves the transmission and reception of IEEE 802.11 Wireless Local Area Network (WLAN) beacon frames with different RF hardware impairments, including phase noise, DC offset, and frequency offset. The WLAN beacon frames were generated using a carrier frequency of 5 GHz and a channel bandwidth of 20 MHz.
 
